@@ -21,6 +21,7 @@ A web-based Student Management System developed using Python Flask and SQLite.
 \- Delete student records
 
 \- Store student information in an SQLite database
+\- Search students by name or email
 
 
 
