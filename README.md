@@ -163,7 +163,6 @@ The application uses SQLite. The database and students table are created automat
 
 
 
-This project demonstrates web application development, version control, containerization, CI/CD automation, and cloud deployment using Microsoft Azure.
-
+This project demonstrates modern software development and automated deployment using Flask, Docker, Jenkins, GitHub Actions, and Microsoft Azure.
 
 
