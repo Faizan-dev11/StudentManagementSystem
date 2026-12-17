@@ -163,5 +163,4 @@ The application uses SQLite. The database and students table are created automat
 
 
 
-This project demonstrates how to develop, test, package, and deploy a web application using modern DevOps tools and cloud technology.
-
+This project demonstrates how to develop, test, package, and automatically deploy a web application using Flask, Docker, Jenkins, GitHub Actions, and Microsoft Azure.
